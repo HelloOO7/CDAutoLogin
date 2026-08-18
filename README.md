@@ -5,10 +5,10 @@ Jednoduchá aplikace, která umožňuje automatické přihlášení k Wi-Fi vlak
 ## Princip fungování
 
 Pro přihlášení k ČD Wi-Fi je obvykle potřeba projít tzv. "captive portálem", tedy bránou v prohlížeči,
-ve které se odsouhlasí podmínky použití a podobně. Tato aplikace uvedené kroky, ovšemže za předpokladu,
-že s podmínkami ČD souhlasíte (ne že by si je někdo četl), provede automaticky za vás na pozadí.
+ve které se odsouhlasí podmínky použití a podobně. Tato aplikace uvedené kroky provede automaticky za vás na pozadí.
 To se hodí například, pokud si chcete při nástupu zobrazit plánek sedadel nebo jiné informace o vlaku,
-ale nechcete kvůli tomu proskakovat obručemi captive portálu.
+ale nechcete kvůli tomu proskakovat obručemi captive portálu. Aplikace také slouží jako účinný ochranný
+prostředek proti videoreklamám nasazeným v některých modernějších vlacích ČD (InterJet, ComfortJet).
 
 ## Přihlášení s mobilními daty
 
@@ -27,3 +27,9 @@ může stát už na nádraží, kde je slabý signál, a tudíž přihlášení 
 pokus o opětovné přihlášení o minutu později, pokud byl příčinou vypršelý timeout spojení (tedy pravděpodobně
 slabý signál), v opačném případě (třeba pokud jste na jiné než českodrážní Wi-Fi) za 5 minut. Po úspěšném
 přihlášení se čekání na captive síť aktivuje znovu rovněž za jednu minutu.
+
+## Kompatibilita s Androidem 17
+
+Na Androidu 17 je potřeba aplikaci udělit oprávnění přístupu k zařízením v místní síti, aby bylo možné komunikovat s routerem. Aplikace by
+si o oprávnění měla říci sama, nicméně jelikož žádné fyzické zařízení s Androidem 17 nemám, není na něm ani testována v terénu, a tudíž je
+možné a pravděpodobné, že nefunguje. Je-li tomu tak, neváhejte to nahlásit.

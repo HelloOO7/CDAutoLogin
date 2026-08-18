@@ -22,4 +22,8 @@
     <string name="hibernation_exemption_message">Váš operační systém ve výchozím nastavení pozastavuje aplikace, které nějakou dobu nepoužíváte. Chcete-li, aby ČDAutoLogin fungovala, aniž byste ji museli čas od času otevřít ručně, je doporučeno ji z tohoto chování vyloučit.</string>
     <string name="foreground_service_notification_title">Přihlašování k ČD WiFi…</string>
     <string name="foreground_service_notification_channel_name">Služba připojení k Wi-Fi</string>
+    <string name="action_needed_local_network_permission">Aplikace potřebuje povolit přístup k zařízením v místní síti (Wi-Fi router).</string>
+    <string name="open_settings">Otevřít nastavení</string>
+    <string name="error_open_settings_failed">Nepodařilo se otevřít detaily aplikace. Akci bude třeba provést ručně.</string>
+    <string name="error">Chyba</string>
 </resources>
